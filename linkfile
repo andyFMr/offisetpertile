@@ -1,0 +1,11 @@
+[objects]
+src/gui.obj
+src/main.obj
+src/opt_wave.obj
+src/sine_lut.obj
+data.obj
+hdr.obj
+e:\Ferramentas\+projects\ROMDev\SNESDev\tools\snesdev\pvsneslib\lib\HiROM_FastROM/crt0_snes.obj
+e:\Ferramentas\+projects\ROMDev\SNESDev\tools\snesdev\pvsneslib\lib\HiROM_FastROM/libc.obj
+e:\Ferramentas\+projects\ROMDev\SNESDev\tools\snesdev\pvsneslib\lib\HiROM_FastROM/libm.obj
+e:\Ferramentas\+projects\ROMDev\SNESDev\tools\snesdev\pvsneslib\lib\HiROM_FastROM/libtcc.obj
